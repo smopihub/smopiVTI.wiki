@@ -43,4 +43,4 @@ Jeżeli czas prawidłowo jest synchronizowany impulsami PPS to obok sekundnika w
 
 ![](https://github.com/smopihub/smopiVTI/blob/master/pics/vti2.png)
 
-Najnowsza wersja dostępna jest na stronie: [https://github.com/smopihub/smopiVTI/releases) jako archiwum tar.gz i zip.
+Najnowsza wersja dostępna jest na stronie: [https://github.com/smopihub/smopiVTI/releases](https://github.com/smopihub/smopiVTI/releases) jako archiwum tar.gz i zip.
