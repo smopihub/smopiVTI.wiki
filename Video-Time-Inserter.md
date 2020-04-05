@@ -11,7 +11,8 @@ Do połączenia modułu GPS z Arduino użyłem przewodów "ż-m" do płytek prot
 Płytkę OSD nakłada się bezpośrednio na Arduino Uno. Na schemacie, kolorem różowym, pokazałem które piny są wykorzystywane do komunikacji między modułami i nie mogą być użyte do innych celów. Przełącznik SW Info służy do zmiany ekranu OSD. Zwarcie pinu D4 z masą układu powoduje przełączenie z ekranu data/czas na ekran informacyjny, pokazujący współrzędne geograficzne, wysokość oraz informacje o widoczności satelitów i dokładności. Przełącznik SW Reset służy do wykonania restartu mikrokontrolera.
 
 **Obudowa**
-Wykorzystałem obudowę  o wymiarach 136x185x60 mm (szer. x dł. x wys.). W przednim panelu zostały wycięte otwory na gniazda: USB i zasilania. Dodatkowo nawierciłem otwory na diodę LED, przełącznik trybu pracy oraz przełączniki astabilne: reset (off-on) i wyłączenia modułu GPS (on-off). DSCF0845_web.JPG
+
+Wykorzystałem obudowę [COMBIPLAST CP-Z-112/J](https://www.tme.eu/pl/details/cp-z-112_j/obudowy-z-panelem/combiplast/) o wymiarach 136x185x60 mm (szer. x dł. x wys.). W przednim panelu zostały wycięte otwory na gniazda: USB i zasilania. Dodatkowo nawierciłem otwory na diodę LED, przełącznik trybu pracy oraz przełączniki astabilne: reset (off-on) i wyłączenia modułu GPS (on-off). DSCF0845_web.JPG
 
 Arduino z modułem OSD przymocowałem bezpośrednio przy przednim panelu. DSCF0850_small.JPG
 
