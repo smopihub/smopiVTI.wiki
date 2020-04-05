@@ -43,4 +43,4 @@ Jeżeli czas prawidłowo jest synchronizowany impulsami PPS to obok sekundnika w
 
 ![](https://github.com/smopihub/smopiVTI/blob/master/pics/vti2.png)
 
-Wykaz wszystkich wersji oprogramowania, wraz z opisem zmian, jest dostępny na stronie: Wersje oprogramowania VTI. Najnowsza wersja dostępna jest na stronie: https://github.com/smopihub/smopiVTI/releases/tag/v2.2 lub jako archiwum tar.gz i zip.
+Najnowsza wersja dostępna jest na stronie: [https://github.com/smopihub/smopiVTI/releases/tag/v2.2](https://github.com/smopihub/smopiVTI/releases/tag/v2.2) lub jako archiwum tar.gz i zip.
