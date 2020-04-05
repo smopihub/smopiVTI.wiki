@@ -1,1 +1,2 @@
-Welcome to the smopiVTI wiki!
+
+START PAGE!
