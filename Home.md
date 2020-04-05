@@ -1,1 +1,2 @@
-Welcome to the smopiVTI wiki!
+* [[Video Time Inserter]]
+* [[Zmiana czcionki w MAX7456]]
