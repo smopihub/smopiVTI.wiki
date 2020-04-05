@@ -31,13 +31,14 @@ Po ponownym uruchomieniu VTI, na ekranie podłączonego pod złącze TV OUT odbi
 ![](https://github.com/smopihub/smopiVTI/blob/master/pics/vlc2_m.jpg)
 
 Ostatnim krokiem jest ponowne wgranie oprogramowania VTI. Po restarcie urządzenia możemy się cieszyć nowymi czcionkami:
+
 ![](https://github.com/smopihub/smopiVTI/blob/master/pics/vlc3_m.png)
 ![](https://github.com/smopihub/smopiVTI/blob/master/pics/vlc4_m.png)
 
 **UWAGA!** Aby po zmianie czcionek VTI działał prawidłowo, koniecznie musimy wprowadzić w kodzie niewielką poprawkę. Linię:
 
-    > // OSD.setCharEncoding( MAX7456_ASCII ); // Only needed if ascii font.
+> // OSD.setCharEncoding( MAX7456_ASCII ); // Only needed if ascii font.
 
 zmieniamy (usuwamy komentarz) na:
 
-    > OSD.setCharEncoding( MAX7456_ASCII ); // Only needed if ascii font.
+> OSD.setCharEncoding( MAX7456_ASCII ); // Only needed if ascii font.
