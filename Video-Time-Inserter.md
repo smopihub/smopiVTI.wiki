@@ -22,7 +22,7 @@ Płytki drukowane zostały przykręcone do obudowy przy pomocy śrubek M3 i tule
 ![Obudowa3](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0853_small.JPG)
 
 Wyprowadzenie sygnału PPS do diody LED wykonałem na uniwersalnej płytce drukowanej. Do tej samej płytki podłączyłem moduł odbiornika GPS.
-![https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0849_small.JPG](Obudowa4)
+![](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0849_small.JPG)
 
 Dolna i górna połowa obudowy zostały skręcone przy pomocy czterech śrub, które dodatkowo mocują do niej nóżki.
 
