@@ -1,5 +1,11 @@
-Układ scalony MAX7456, który jest sercem użytego przeze mnie OSD Shield, ma możliwość zmiany wyświetlanych czcionek i znaków graficznych. W bibliotece obsługi tego układu, w podkatalogu examples/UploadFont/, został załączony przykładowy program. Krój czcionek i znaków graficznych domyślnie wgranych do układu, delikatnie mówiąc, nie zachwyca: MAXIM.png
-Dlatego zdecydowałem się na wgranie zestawu "CUSTOM", który prezentuje się zdecydowanie lepiej: CUSTOM.png
+Układ scalony **MAX7456**, który jest sercem użytego przeze mnie OSD Shield, ma możliwość zmiany wyświetlanych czcionek i znaków graficznych. W [bibliotece](https://github.com/smopihub/smopiVTI/blob/master/pics/MAX7456.tar.gz) obsługi tego układu, w podkatalogu _examples/UploadFont/_, został załączony przykładowy program. Krój czcionek i znaków graficznych domyślnie wgranych do układu, delikatnie mówiąc, nie zachwyca:
+
+![](https://github.com/smopihub/smopiVTI/blob/master/pics/MAXIM.png)
+
+Dlatego zdecydowałem się na wgranie zestawu "CUSTOM", który prezentuje się zdecydowanie lepiej:
+
+![](https://github.com/smopihub/smopiVTI/blob/master/pics/CUSTOM.png)
+
 W tym celu należy otworzyć plik źródłowy UploadFont.ino i w sposób normalny wgrać do VTI. Po restarcie Arduino, na ekranie podłączonego pod złącze TV OUT odbiornika, powinniśmy zobaczyć coś takiego:
 vlc1.jpg
 Definicja czcionek i znaków znajduje się w plikach: CUSTOM.mcm, ASCII.mcm oraz MAXIM.mcm (domyślny). Ja zdecydowałem się na wgranie pliku CUSTOM.mcm. W tym celu musimy posłużyć się oprogramowaniem umożliwiającym transmisję szeregową w standardzie XMODEM. W systemie Windows może to być np. HyperTerminal. Osobiście wykorzystałem program Minicom w systemie Xubuntu 14.04 LTS. Po jego uruchomieniu i ustawieniu prawidłowych parametrów transmisji (38400 8N1, w moim systemie port: /dev/ttyACM0) powinniśmy zobaczyć w oknie terminala komunikat informujący o gotowości urządzenia do transmisji danych: minicom1.jpg
