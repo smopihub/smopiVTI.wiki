@@ -14,7 +14,7 @@ Płytkę OSD nakłada się bezpośrednio na Arduino Uno. Na schemacie, kolorem r
 
 Wykorzystałem obudowę [COMBIPLAST CP-Z-112/J](https://www.tme.eu/pl/details/cp-z-112_j/obudowy-z-panelem/combiplast/) o wymiarach 136x185x60 mm (szer. x dł. x wys.). W przednim panelu zostały wycięte otwory na gniazda: USB i zasilania. Dodatkowo nawierciłem otwory na diodę LED, przełącznik trybu pracy oraz przełączniki astabilne: reset (off-on) i wyłączenia modułu GPS (on-off).
 
-[[DSCF0845_web.JPG]]
+![Obudowa1](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0845_web.JPG)
 
 Arduino z modułem OSD przymocowałem bezpośrednio przy przednim panelu. DSCF0850_small.JPG
 
