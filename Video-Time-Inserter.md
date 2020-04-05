@@ -13,7 +13,6 @@ Do połączenia modułu GPS z Arduino użyłem przewodów "ż-m" do płytek prot
 Płytkę OSD nakłada się bezpośrednio na Arduino Uno. Na schemacie, kolorem różowym, pokazałem które piny są wykorzystywane do komunikacji między modułami i nie mogą być użyte do innych celów. Przełącznik SW Info służy do zmiany ekranu OSD. Zwarcie pinu D4 z masą układu powoduje przełączenie z ekranu data/czas na ekran informacyjny, pokazujący współrzędne geograficzne, wysokość oraz informacje o widoczności satelitów i dokładności. Przełącznik SW Reset służy do wykonania restartu mikrokontrolera.
 
 ## Obudowa
-
 Wykorzystałem obudowę [COMBIPLAST CP-Z-112/J](https://www.tme.eu/pl/details/cp-z-112_j/obudowy-z-panelem/combiplast/) o wymiarach 136x185x60 mm (szer. x dł. x wys.). W przednim panelu zostały wycięte otwory na gniazda: USB i zasilania. Dodatkowo nawierciłem otwory na diodę LED, przełącznik trybu pracy oraz przełączniki astabilne: reset (off-on) i wyłączenia modułu GPS (on-off).
 ![Obudowa1](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0845_web.JPG)
 
@@ -29,7 +28,6 @@ Wyprowadzenie sygnału PPS do diody LED wykonałem na uniwersalnej płytce druko
 Dolna i górna połowa obudowy zostały skręcone przy pomocy czterech śrub, które dodatkowo mocują do niej nóżki.
 
 ## Oprogramowanie
-
 Oprogramowanie piszę w środowisku Arduino IDE i jest ono publicznie dostępne na platformie Github. Należy pobrać najnowsze wydanie i zapisać na dysku lokalnym, najlepiej w lokalizacji którą ustawiliśmy w IDE jako domyślne miejsce przechowywania szkiców.ArduinoIDE1.png W tym samym katalogu tworzymy podkatalog libraries i do niego zapisujemy wszystkie używane przez nas dodatkowe biblioteki. Następnie plik smopiVTI.ino otwieramy w IDE, kompilujemy i wysyłamy do Arduino, pamiętając by na ten czas odłączyć od odbiornika GPS zasilanie. Efekt działania programu można śledzić na ekranie telewizora podłączonego pod gniazdo Video OUT lub na komputerze. W tym drugim przypadku musimy posiadać tzw. video grabber. Wykaz dodatkowych (niestandardowych) bibliotek wykorzystanych w programie:
 * [Time](http://www.pjrc.com/teensy/td_libs_Time.html),
 * [TinyGPS++](http://arduiniana.org/libraries/tinygpsplus/),
