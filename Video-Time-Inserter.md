@@ -16,7 +16,7 @@ Wykorzystałem obudowę [COMBIPLAST CP-Z-112/J](https://www.tme.eu/pl/details/cp
 ![Obudowa1](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0845_web.JPG)
 
 Arduino z modułem OSD przymocowałem bezpośrednio przy przednim panelu.
-![https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0850_small.JPG](Obudowa2)
+![](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0850_small.JPG)
 
 Płytki drukowane zostały przykręcone do obudowy przy pomocy śrubek M3 i tulejek dystansowych.
 ![Obudowa3](https://github.com/smopihub/smopiVTI/blob/master/pics/DSCF0853_small.JPG)
