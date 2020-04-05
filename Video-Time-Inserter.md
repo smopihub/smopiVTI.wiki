@@ -39,4 +39,6 @@ W podstawowym trybie pracy na ekranie wyświetlana jest data w formacie rrrr-mm-
 ![](https://github.com/smopihub/smopiVTI/blob/master/pics/vti1.png)
 Jeżeli czas prawidłowo jest synchronizowany impulsami PPS to obok sekundnika wyświetlana jest litera "P". W prawym górnym rogu pokazywana jest licznik pół obrazów a na dole obok daty ilość aktualnie widocznych satelitów systemu GPS. Szczegółowy opis metody analizy czasu rejestracji obrazu znajduje się na stronie: Video exposure time analysis from recordings with video time insertion.
 
+![](https://github.com/smopihub/smopiVTI/blob/master/pics/vti2.png)
+
 Wykaz wszystkich wersji oprogramowania, wraz z opisem zmian, jest dostępny na stronie: Wersje oprogramowania VTI. Najnowsza wersja dostępna jest na stronie: https://github.com/smopihub/smopiVTI/releases/tag/v2.2 lub jako archiwum tar.gz i zip.
